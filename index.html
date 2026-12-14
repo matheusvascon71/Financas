@@ -596,6 +596,100 @@ ul.dleg > li.dleg-h{display:grid;font-size:11.5px;color:var(--muted);line-height
 .ci-nota{margin:8px 0 0;font-size:12.5px;color:var(--muted)}
 .form[data-modo="inicial"] .per{grid-template-columns:auto minmax(0,1.5fr) minmax(0,1fr)}
 
+/* ---------- Data de cadastro (no formulário) ---------- */
+.meta-cad{margin:-6px 0 0;font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;gap:2px 12px}
+.meta-cad b{font-weight:600;color:var(--ink)}
+/* ---------- Plano do mês ---------- */
+.plano-box{margin-top:18px}
+.plano-h{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 14px;margin-bottom:14px}
+.plano-h h2{margin:0}
+.plano-h .box-sub{margin:0;font-size:13.5px;color:var(--muted)}
+.plano-acts{margin-left:auto;display:flex;gap:8px;flex-wrap:wrap}
+.plano-acts .btn{padding:7px 12px;font-size:14px}
+.plano-vazio{display:flex;align-items:center;flex-wrap:wrap;gap:10px 18px}
+.plano-vazio p{margin:0;flex:1 1 360px;color:var(--muted);font-size:14.5px}
+.plano-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:22px;align-items:start}
+.pr{width:100%;border-collapse:collapse;font-size:14px}
+.pr th, .pr td{padding:8px 6px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+.pr thead th{font-size:12.5px;font-weight:600;color:var(--muted);padding-top:0}
+.pr th[scope="row"], .pr thead th:first-child{text-align:left;font-weight:600;color:var(--ink);padding-left:0}
+.pr thead th:first-child{color:var(--muted)}
+.pr tr.sobra th, .pr tr.sobra td{font-weight:650;border-bottom:0}
+.pr .dv{font-weight:600}
+.dv.ruim{color:var(--neg)} .dv.bom{color:var(--pos)} .dv.zero{color:var(--muted);font-weight:400}
+.pr-nota{margin:8px 0 0;font-size:12.5px;color:var(--muted)}
+.vb-tit{margin:0 0 8px;font-size:14px;font-weight:650}
+.vb{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.vb li{font-size:13.5px}
+.vb .vb-l{display:flex;align-items:baseline;gap:8px}
+.vb .vb-l span:first-child{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.vb .vb-l span:last-child{margin-left:auto;white-space:nowrap;color:var(--muted)}
+.vb .vb-l b{color:var(--ink);font-weight:600}
+.vb .pbar{margin:5px 0 0;height:8px}
+.vb .pbar i{background:var(--accent)}
+.vb li.estouro .pbar i{background:var(--neg)}
+.vb li.estouro .vb-l span:last-child{color:var(--neg);font-weight:600}
+.vb-vazio{margin:0;font-size:13.5px;color:var(--muted)}
+.dsv-h{display:flex;align-items:baseline;gap:10px;margin:20px 0 6px;padding-top:14px;border-top:1px solid var(--line)}
+.dsv-h h3{font-size:15px;font-weight:650}
+.dsv-h small{color:var(--muted);font-size:13px}
+.dsv{list-style:none;margin:0;padding:0}
+.dsv li{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 12px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
+.dsv .dt{display:flex;flex-direction:column;min-width:0}
+.dsv .dt b{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.dsv .dt small{color:var(--muted);font-size:12.5px}
+.dsv .dv{white-space:nowrap;text-align:right}
+.bdg{display:inline-block;padding:2px 8px;border-radius:999px;font-size:11.5px;font-weight:650;white-space:nowrap;background:var(--surface-2);color:var(--muted);border:1px solid var(--line)}
+.bdg.fora{background:var(--tag);color:var(--tag-ink);border-color:transparent}
+.bdg.alt{background:var(--accent-soft);color:var(--accent);border-color:transparent}
+.bdg.verba{background:color-mix(in srgb, var(--neg) 12%, transparent);color:var(--neg);border-color:transparent}
+.dsv-ok{margin:6px 0 0;color:var(--pos);font-weight:600;font-size:14px}
+.dsv-mais{margin:8px 0 0}
+.plano-falta{margin:10px 0 0;font-size:13px;color:var(--muted)}
+.tg.pl-fora{background:var(--tag);color:var(--tag-ink);border-color:transparent}
+.tg.pl-alt{background:var(--accent-soft);color:var(--accent);border-color:transparent}
+/* ---------- Formulário do plano ---------- */
+.pf-res{list-style:none;margin:0;padding:0;font-size:14px}
+.pf-res li{display:flex;flex-wrap:wrap;gap:2px 10px;padding:7px 0;border-bottom:1px solid var(--line)}
+.pf-res li b{min-width:80px}
+.pf-res li span{color:var(--muted)}
+.pf-pes{border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.pf-pes + .pf-pes{margin-top:10px}
+.pf-pes h4{margin:0 0 8px;font-size:15px;display:flex;align-items:center;gap:8px}
+.pf-vb{display:grid;grid-template-columns:minmax(0,1fr) 130px;gap:4px 12px;align-items:center;padding:6px 0;border-top:1px solid var(--line)}
+.pf-vb label{font-size:14px;min-width:0}
+.pf-vb small{display:block;color:var(--muted);font-size:12px}
+.pf-vb .txt{text-align:right;padding:8px 10px;min-height:40px}
+.pf-add{margin-top:8px;max-width:260px}
+.pf-tot{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;padding:12px;border-radius:12px;background:var(--surface-2)}
+.pf-tot span{display:block;font-size:12.5px;color:var(--muted)}
+.pf-tot b{font-family:var(--display);font-weight:650;font-size:16px;white-space:nowrap}
+.pf-tot b.neg{color:var(--neg)}
+.vb .vb-l span:first-child{flex:0 0 auto;max-width:55%}
+.vb .vb-l span:last-child{white-space:normal;text-align:right}
+@media (max-width: 720px){
+  .plano-grid{grid-template-columns:1fr}
+  .plano-acts{margin-left:0;width:100%}
+  .pf-tot{grid-template-columns:repeat(2,minmax(0,1fr))}
+  /* tabela plano × real empilhada: nome e desvio em cima, planejado e previsto embaixo */
+  .pr thead{display:none}
+  .pr, .pr tbody{display:block}
+  .pr tr{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:10px;padding:8px 0;border-bottom:1px solid var(--line)}
+  .pr tr.sobra{border-bottom:0}
+  .pr th, .pr td{border:0;padding:0}
+  .pr th[scope="row"]{grid-column:1;grid-row:1}
+  .pr td.dv{grid-column:2;grid-row:1}
+  .pr td:nth-of-type(1){grid-column:1;grid-row:2;text-align:left;font-size:12.5px;color:var(--muted);font-weight:400}
+  .pr td:nth-of-type(2){grid-column:2;grid-row:2;font-size:12.5px;color:var(--muted);font-weight:400}
+  .pr td:nth-of-type(1)::before{content:"planejado "}
+  .pr td:nth-of-type(2)::before{content:"agora "}
+  /* desvios: etiqueta e valor em cima, descrição embaixo */
+  .dsv li{grid-template-columns:minmax(0,1fr) auto}
+  .dsv .bdg{grid-row:1;grid-column:1;justify-self:start}
+  .dsv .dv{grid-row:1;grid-column:2}
+  .dsv .dt{grid-row:2;grid-column:1 / -1}
+}
+
 /* ---------- Responsivo ---------- */
 @media (min-width: 960px){ .col.is-active{box-shadow:0 0 0 2px var(--c)} }
 @media (max-width: 860px){
@@ -696,6 +790,8 @@ ul.dleg > li.dleg-h{display:grid;font-size:11.5px;color:var(--muted);line-height
   </section>
 
   <section class="pag" id="pag" aria-label="Pagamentos e recebimentos do mês"></section>
+
+  <section class="box plano-box" id="plano" aria-labelledby="planoTit"></section>
 
   <div class="fxbar" id="fxBar" role="status" hidden></div>
 
@@ -800,6 +896,10 @@ const LS_ABA = 'financas-aba';
 const SOMENTE_PROPRIO = CFG.somenteProprio || {};
 const LS_PERFIL_TESTE = 'financas-perfil-teste';
 let RESTRITO = null, PESSOAS_TODAS = null;
+// Administrador (config.js "admins"): vê tudo como a família e é o único que altera ou apaga um plano salvo.
+const ADMINS = Array.isArray(CFG.admins) ? CFG.admins.map(String) : [];
+let ADMIN = false;
+const PERFIL_ADMIN_TESTE = '__admin';
 function aplicarPerfil(pessoaId) {
   const p = PESSOAS.find(x => x.id === pessoaId);
   if (!p) return;
@@ -1000,6 +1100,7 @@ const S = {
   recs: [], cats: null, itens: new Map(),
   aba: PESSOAS.some(p => p.id === abaSalva) ? abaSalva : PESSOAS[0].id,
   fx: { nat: null, cat: null, cartao: null }, foco: null, st: 'todos', invest: [],
+  planos: new Map(), planosPorAno: new Map(), planosErro: null, planoTodos: false, planoCmp: null,
   ocultos: new Set((() => { try { return JSON.parse(LS.get(LS_OCULTOS) || '[]'); } catch (e) { return []; } })()),
   pend: false, user: null
 };
@@ -1009,8 +1110,10 @@ let store = null;
 function LocalStore(restrito) {
   const KEY = 'financas-dados-v1';
   const meu = d => !restrito || d.pessoa === restrito;
-  let mem = { lanc: {}, recs: {}, cats: null };
+  let mem = { lanc: {}, recs: {}, cats: null, planos: {} };
   try { const s = LS.get(KEY); if (s) mem = Object.assign(mem, JSON.parse(s)); } catch (e) { /* começa vazio */ }
+  if (!mem.planos) mem.planos = {};
+  const negado = () => { const e = new Error('Só o administrador pode alterar ou apagar um plano salvo.'); e.code = 'permission-denied'; return Promise.reject(e); };
   let cb = null, anos = new Set();
   const emitir = () => {
     if (!cb) return;
@@ -1018,6 +1121,8 @@ function LocalStore(restrito) {
     anos.forEach(y => cb.lancYear(y, todos.filter(l => l.mes.slice(0, 4) === y)));
     cb.recs(Object.values(mem.recs).filter(meu)); cb.cats(mem.cats);
     cb.invest(todos.filter(l => l.tipo === 'investimento'));
+    const pls = Object.entries(mem.planos).map(([id, d]) => ({ ...d, id })).filter(meu);
+    anos.forEach(y => cb.planosYear(y, pls.filter(d => String(d.mes).slice(0, 4) === y)));
   };
   const mudou = () => { LS.set(KEY, JSON.stringify(mem)); emitir(); return Promise.resolve(); };
   return {
@@ -1033,8 +1138,15 @@ function LocalStore(restrito) {
     updRec(id, p) { if (mem.recs[id]) Object.assign(mem.recs[id], p); return mudou(); },
     delRec(id) { delete mem.recs[id]; return mudou(); },
     saveCats(l) { mem.cats = l; return mudou(); },
-    exportAll() { return Promise.resolve({ lanc: Object.values(mem.lanc).filter(meu), recs: Object.values(mem.recs).filter(meu) }); },
-    limpar() { mem = { lanc: {}, recs: {}, cats: null }; return mudou(); },
+    // planos: imita as regras do Firestore (criar só se não existir; alterar e apagar só o administrador)
+    salvarPlano(docs) {
+      if (restrito) return negado();
+      if (!ADMIN && docs.some(d => mem.planos[idPlano(d.mes, d.pessoa)])) return negado();
+      docs.forEach(d => { mem.planos[idPlano(d.mes, d.pessoa)] = JSON.parse(JSON.stringify(d)); }); return mudou();
+    },
+    apagarPlano(ids) { if (!ADMIN) return negado(); ids.forEach(id => { delete mem.planos[id]; }); return mudou(); },
+    exportAll() { return Promise.resolve({ lanc: Object.values(mem.lanc).filter(meu), recs: Object.values(mem.recs).filter(meu), planos: Object.entries(mem.planos).map(([id, d]) => ({ ...d, id })).filter(meu) }); },
+    limpar() { mem = { lanc: {}, recs: {}, cats: null, planos: {} }; return mudou(); },
     importar(lanc, recs) {
       lanc.forEach(d => { const id = uid(); mem.lanc[id] = { ...d, id }; });
       recs.forEach(d => { const id = uid(); mem.recs[id] = { ...d, id }; });
@@ -1059,9 +1171,12 @@ async function carregarFirebase() {
 function FirebaseStore(restrito) {
   // restrito = id da pessoa (ex.: "rhuan"): todas as consultas pedem só os documentos dela,
   // que é o que as regras do Firestore permitem para esse perfil.
-  let db, L, R, C, cb;
-  const ouvintes = new Map();
-  let anosPedidos = new Set(), meusLanc = null, ouvinteRestrito = null;
+  let db, L, R, C, P, cb;
+  const ouvintes = new Map(), ouvintesP = new Map();
+  let anosPedidos = new Set(), meusLanc = null, ouvinteRestrito = null, meusPlanos = null, ouvintePRestrito = null;
+  // erro nos planos (ex.: regras ainda sem a coleção "planos") não derruba o resto do app
+  const erroPlanos = e => cb.planosErro(e);
+  const distribuirP = () => { if (meusPlanos) anosPedidos.forEach(y => cb.planosYear(y, meusPlanos.filter(d => String(d.mes).slice(0, 4) === y))); };
   const soMeus = q => restrito ? q.where('pessoa', '==', restrito) : q;
   const distribuir = () => { if (meusLanc) anosPedidos.forEach(y => cb.lancYear(y, meusLanc.filter(l => String(l.mes).slice(0, 4) === y))); };
   const doc2 = d => ({ ...d.data(), id: d.id });
@@ -1071,7 +1186,7 @@ function FirebaseStore(restrito) {
       cb = c;
       db = firebase.firestore();
       try { await db.enablePersistence({ synchronizeTabs: true }); } catch (e) { /* sem cache offline neste navegador */ }
-      L = db.collection('lancamentos'); R = db.collection('recorrentes'); C = db.collection('config');
+      L = db.collection('lancamentos'); R = db.collection('recorrentes'); C = db.collection('config'); P = db.collection('planos');
       soMeus(R).onSnapshot({ includeMetadataChanges: true }, s => { cb.recs(s.docs.map(doc2)); cb.meta(s.metadata); }, e => cb.error(e));
       C.doc('categorias').onSnapshot(d => cb.cats(d.exists ? (d.data().lista || null) : null), e => cb.error(e));
       // Todos os investimentos (de todos os anos), para somar o que já foi investido.
@@ -1085,6 +1200,8 @@ function FirebaseStore(restrito) {
         if (!ouvinteRestrito) ouvinteRestrito = soMeus(L).onSnapshot({ includeMetadataChanges: true },
           s => { meusLanc = s.docs.map(doc2); distribuir(); cb.invest(meusLanc.filter(l => l.tipo === 'investimento')); cb.meta(s.metadata); }, e => cb.error(e));
         else distribuir();
+        if (!ouvintePRestrito) ouvintePRestrito = soMeus(P).onSnapshot(s => { meusPlanos = s.docs.map(doc2); distribuirP(); }, erroPlanos);
+        else distribuirP();
         return;
       }
       ys.forEach(y => {
@@ -1094,6 +1211,11 @@ function FirebaseStore(restrito) {
         ouvintes.set(y, un);
       });
       for (const [y, un] of ouvintes) if (!ys.has(y)) { un(); ouvintes.delete(y); cb.lancYear(y, null); }
+      ys.forEach(y => {
+        if (ouvintesP.has(y)) return;
+        ouvintesP.set(y, P.where('mes', '>=', y + '-01').where('mes', '<=', y + '-12').onSnapshot(s => cb.planosYear(y, s.docs.map(doc2)), erroPlanos));
+      });
+      for (const [y, un] of ouvintesP) if (!ys.has(y)) { un(); ouvintesP.delete(y); cb.planosYear(y, null); }
     },
     addLanc(docs) { const b = db.batch(); docs.forEach(d => b.set(L.doc(), limpo(d))); return b.commit(); },
     updLanc(id, p) { return L.doc(id).update(limpo(p)); },
@@ -1104,7 +1226,14 @@ function FirebaseStore(restrito) {
     updRec(id, p) { return R.doc(id).update(limpo(p)); },
     delRec(id) { return R.doc(id).delete(); },
     saveCats(lista) { return C.doc('categorias').set({ lista }); },
-    async exportAll() { const [a, b] = await Promise.all([soMeus(L).get(), soMeus(R).get()]); return { lanc: a.docs.map(doc2), recs: b.docs.map(doc2) }; }
+    // um documento por pessoa e mês ("2026-12_matheus"); as regras só deixam criar, e o administrador alterar/apagar
+    salvarPlano(docs) { const b = db.batch(); docs.forEach(d => b.set(P.doc(idPlano(d.mes, d.pessoa)), limpo(d))); return b.commit(); },
+    apagarPlano(ids) { const b = db.batch(); ids.forEach(id => b.delete(P.doc(id))); return b.commit(); },
+    async exportAll() {
+      const [a, b] = await Promise.all([soMeus(L).get(), soMeus(R).get()]);
+      let planos = []; try { planos = (await soMeus(P).get()).docs.map(doc2); } catch (e) { /* sem acesso aos planos */ }
+      return { lanc: a.docs.map(doc2), recs: b.docs.map(doc2), planos };
+    }
   };
 }
 
@@ -1194,8 +1323,9 @@ function render() {
   const r = resumo(itens);                                   // de todos: usado nas colunas
   const itensF = itens.filter(i => !oculto(i.pessoa));       // só quem está com o olho aberto
   const rF = resumo(itensF);                                 // usado no painel e nos gráficos
+  S.planoCmp = naProj() ? null : compararPlano(S.mes, itens);  // plano × real do mês aberto
   if (naProj()) { renderCarteira(r); renderFiltro(); renderProj(); renderFab(); return; }
-  renderMes(); renderCarteira(r); renderFiltro(); renderFigs(rF); renderFlow(rF); renderCartoes(itensF); renderPag(itensF); renderFxBar(); renderCats(itensF);
+  renderMes(); renderCarteira(r); renderFiltro(); renderFigs(rF); renderFlow(rF); renderCartoes(itensF); renderPag(itensF); renderPlano(); renderFxBar(); renderCats(itensF);
   renderCols(itens, r); renderLanc(itensF); renderDonut(itensF, rF); renderFV(itensF, rF); renderEvo(true); renderFab();
   if (S.foco) { const el = document.querySelector(S.foco); if (el) el.focus(); S.foco = null; }
 }
@@ -1504,6 +1634,9 @@ function colHtml(p, its, rp) {
 }
 function tagsDe(it) {
   const tags = [];
+  const pt = S.planoCmp && S.planoCmp.tags.get(it.id);
+  if (pt === 'fora') tags.push('<em class="tg pl-fora">Fora do plano</em>');
+  else if (pt === 'alt') tags.push('<em class="tg pl-alt">Alterado após o plano</em>');
   const vi = vencInfo(it);
   if (vi) tags.push(`<em class="tg venc ${vi.atras ? 'atras' : ''}">${vi.txt}</em>`);
   if (it.origem === 'fixo') tags.push(`<em class="tg fixo">${it.fim ? 'Todo mês até ' + rotulo(it.fim) : 'Todo mês'}</em>`);
@@ -1832,6 +1965,7 @@ function montarForm(valor, desc, venc) {
   const iniOpts = [0, 1, 2].map(k => { const m = addM(S.mes, k); return `<option value="${m}">${cap(nomeMes(m))} de ${m.slice(0, 4)}</option>`; }).join('');
   $('#sheetBody').innerHTML = `
   <div class="form" id="form" data-modo="${F.modo}" data-origem="${ed ? it.origem : 'novo'}">
+    ${ed ? metaCad(it) : ''}
     <div class="seg tipo-seg" data-f="tipo" role="group" aria-label="Tipo de lançamento">
       <button type="button" data-v="gasto">Gasto</button><button type="button" data-v="entrada">Entrada</button><button type="button" data-v="investimento">Investimento</button>
     </div>
@@ -2021,9 +2155,17 @@ function salvar() {
   } else {
     const it = F.item; msg = 'Alterações salvas';
     // a data só é regravada se foi mexida, para não trocar o dia de quem já tinha (ex.: dia 31 em mês de 30)
-    if (it.origem === 'avulso') p = store.updLanc(it.id, { ...base, valor: v, pago: pagoForm(), ...(F.vencMudou ? { venc: vencIn || null } : {}) });
+    // "alterado em": só quando algo do lançamento mudou de fato (marcar como pago não conta)
+    const nulo = x => x == null || x === '' ? null : x;
+    const mudou = v !== it.valor
+      || ['tipo', 'pessoa', 'cat', 'desc'].some(k => nulo(base[k]) !== nulo(it[k]))
+      || nulo(base.forma) !== (it.tipo === 'gasto' ? (it.forma || 'debito') : null)
+      || nulo(base.nat) !== nulo(natDe(it)) || nulo(base.cartao) !== nulo(normNome(it.cartao))
+      || (F.vencMudou && (it.origem === 'avulso' ? nulo(vencIn) !== nulo(it.venc) : dia !== nulo(it.dia)));
+    const ed = mudou ? { editadoEm: Date.now() } : {}, tsEd = Date.now();
+    if (it.origem === 'avulso') p = store.updLanc(it.id, { ...base, valor: v, pago: pagoForm(), ...ed, ...(F.vencMudou ? { venc: vencIn || null } : {}) });
     else if (it.origem === 'parcela') p = Promise.all([
-      store.updGrupo(it.grupo, { pessoa: base.pessoa, cat: base.cat, desc: base.desc, forma: base.forma, nat: base.nat, cartao: base.cartao, valor: v, ...(F.vencMudou ? { dia } : {}) }),
+      store.updGrupo(it.grupo, { pessoa: base.pessoa, cat: base.cat, desc: base.desc, forma: base.forma, nat: base.nat, cartao: base.cartao, valor: v, ...ed, ...(F.vencMudou ? { dia } : {}) }),
       store.updLanc(it.id, { pago: pagoForm() })
     ]);
     else {
@@ -2035,16 +2177,16 @@ function salvar() {
       const soTermino = v === rec.valor && ['tipo', 'pessoa', 'cat', 'desc', 'forma', 'cartao'].every(k => (base[k] || null) === (rec[k] || null))
         && base.nat === natDe({ ...rec, origem: 'fixo' }) && !F.vencMudou;
       if (soTermino) {
-        p = store.updRec(rec.id, { fim, pagos });
+        p = store.updRec(rec.id, { fim, pagos, ...((fim || null) !== (rec.fim || null) ? { editadoEm: tsEd } : {}) });
         if ((fim || null) !== (rec.fim || null)) msg = fim ? `Agora repete até ${rotulo(fim)}` : 'Agora repete sem data final';
       } else if (F.escopo === 'mes') {
         p = Promise.all([store.updRec(rec.id, { pulos: [...(rec.pulos || []), it.mes], fim }), store.addLanc([{ ...base, valor: v, mes: it.mes, origemRec: rec.id, pago: pg, venc: vencIn || null, ts }])]);
       } else if (it.mes <= rec.inicio) {
-        p = store.updRec(rec.id, { ...base, valor: v, fim, pagos, ...(F.vencMudou ? { dia } : {}) });
+        p = store.updRec(rec.id, { ...base, valor: v, fim, pagos, editadoEm: tsEd, ...(F.vencMudou ? { dia } : {}) });
       } else {
         p = Promise.all([
           store.updRec(rec.id, { fim: addM(it.mes, -1) }),
-          store.addRec({ ...base, valor: v, inicio: it.mes, fim, pulos: (rec.pulos || []).filter(m => m > it.mes), pagos: pagos.filter(m => m >= it.mes), dia: F.vencMudou ? dia : (rec.dia == null ? null : rec.dia), ts: rec.ts || ts })
+          store.addRec({ ...base, valor: v, inicio: it.mes, fim, pulos: (rec.pulos || []).filter(m => m > it.mes), pagos: pagos.filter(m => m >= it.mes), dia: F.vencMudou ? dia : (rec.dia == null ? null : rec.dia), ts: rec.ts || ts, editadoEm: tsEd, anterior: rec.id })
         ]);
       }
     }
@@ -2075,6 +2217,295 @@ function excluir(modo) {
   }
   vigiar(p, 'Lançamento excluído');
   fechar();
+}
+
+/* ================= Plano do mês ================= */
+// O plano é uma "foto" do mês: os lançamentos previstos e uma verba por categoria para os gastos do dia a dia.
+// Fica na coleção "planos", um documento por pessoa e mês ("2026-12_matheus"). Depois de salvo, só o
+// administrador altera ou apaga (as regras do Firestore garantem isso; o app só se adapta).
+const idPlano = (mes, pessoa) => mes + '_' + pessoa;
+const TIPO_NOME = { entrada: 'entrada', gasto: 'gasto', investimento: 'investimento' };
+function raizRec(id) {   // um "todo mês" alterado "daqui em diante" vira outro; segue até o original
+  let cur = id;
+  for (let n = 0; n < 40; n++) { const r = S.recs.find(x => x.id === cur); if (!r || !r.anterior || r.anterior === cur) return cur; cur = r.anterior; }
+  return cur;
+}
+function chavePlano(it) {
+  if (it.origem === 'fixo') return 'rec_' + raizRec(it.recId) + '_' + it.mes;
+  if (it.origemRec) return 'rec_' + raizRec(it.origemRec) + '_' + it.mes;   // "todo mês" alterado só neste mês
+  return it.id;
+}
+const fotoItem = it => ({
+  k: chavePlano(it), tipo: it.tipo, pessoa: it.pessoa, cat: it.cat || null, desc: String(it.desc || '').trim(), valor: +it.valor || 0,
+  nat: natDe(it), forma: it.tipo === 'gasto' ? (it.forma || 'debito') : null,
+  cartao: it.tipo === 'gasto' && it.forma === 'cartao' ? (normNome(it.cartao) || null) : null,
+  origem: it.origem || null, venc: vencDe(it), pl: it.origem === 'parcela' ? it.parcela + '/' + it.parcelas : null
+});
+const planosDoMes = mes => PESSOAS.map(p => S.planos.get(idPlano(mes, p.id))).filter(Boolean);
+const podeSalvarPlano = mes => !RESTRITO && !S.planosErro && (ADMIN || mes >= S.hoje);
+const fmtSinal = d => (d > 0 ? '+' : d < 0 ? '−' : '') + fmt(Math.abs(d));
+const pad2 = n => String(n).padStart(2, '0');
+function fmtDataHora(ts) {
+  const n = +ts; if (!(n > 946684800000)) return '';
+  const d = new Date(n);
+  return pad2(d.getDate()) + '/' + pad2(d.getMonth() + 1) + '/' + d.getFullYear() + ' às ' + pad2(d.getHours()) + ':' + pad2(d.getMinutes());
+}
+const CAMPOS_PLANO = [
+  ['valor', 'Valor', v => fmt(v)], ['tipo', 'Tipo', v => TIPO_NOME[v] || v], ['pessoa', 'Quem', v => nomeDe(v)],
+  ['cat', 'Categoria', (v, t) => achaCat(t, v).nome], ['desc', 'Descrição', v => v ? '“' + v + '”' : 'sem descrição'],
+  ['venc', 'Vencimento', v => v ? fmtDia(v) : 'sem data'], ['forma', 'Pagamento', v => v === 'cartao' ? 'cartão' : 'Pix/débito'],
+  ['cartao', 'Cartão', v => v || 'sem nome'], ['nat', 'Despesa', v => v === 'fixa' ? 'fixa' : 'variável']
+];
+function diferencasPlano(x, y) {
+  return CAMPOS_PLANO
+    .filter(([k]) => (x[k] == null ? null : x[k]) !== (y[k] == null ? null : y[k]))
+    .filter(([k]) => !(k === 'cartao' && x.forma !== 'cartao' && y.forma !== 'cartao'))
+    .map(([k, nome, f]) => `${nome}: ${f(x[k], x.tipo)} → ${f(y[k], y.tipo)}`);
+}
+function compararPlano(mes, itens) {
+  const docs = planosDoMes(mes);
+  if (!docs.length) return null;
+  const comPlano = new Set(docs.map(d => d.pessoa)), vis = id => !oculto(id);
+  const plano = []; docs.forEach(d => (d.itens || []).forEach(x => plano.push({ ...x, pessoa: x.pessoa || d.pessoa })));
+  const atuais = itens.filter(i => comPlano.has(i.pessoa));
+  const mapaP = new Map(plano.map(x => [x.k, x]));
+  const usados = new Set(), tags = new Map(), noPlano = new Map(), desvios = [];
+  const verba = {}, consumo = {};   // verbas de quem está visível, somadas por categoria
+  docs.forEach(d => { if (vis(d.pessoa)) Object.entries(d.verbas || {}).forEach(([c, v]) => { if (+v > 0) verba[c] = (verba[c] || 0) + +v; }); });
+  const efeito = (tipo, v) => tipo === 'entrada' ? v : -v;   // efeito na sobra do mês
+  atuais.forEach(i => {
+    const k = chavePlano(i), x = mapaP.get(k);
+    if (x && !usados.has(k)) {
+      usados.add(k); noPlano.set(i.id, x);
+      const mud = diferencasPlano(x, fotoItem(i));
+      if (mud.length && (vis(i.pessoa) || vis(x.pessoa))) {
+        desvios.push({ t: 'alt', i, x, mud, dS: efeito(i.tipo, i.valor) - efeito(x.tipo, x.valor), dV: i.tipo === x.tipo ? i.valor - x.valor : null });
+        tags.set(i.id, 'alt');
+      }
+      return;
+    }
+    if (!vis(i.pessoa)) return;
+    if (i.tipo === 'gasto' && verba[i.cat]) { consumo[i.cat] = (consumo[i.cat] || 0) + i.valor; tags.set(i.id, 'verba'); return; }
+    desvios.push({ t: 'fora', i, dS: efeito(i.tipo, i.valor), dV: i.valor }); tags.set(i.id, 'fora');
+  });
+  plano.forEach(x => { if (!usados.has(x.k) && vis(x.pessoa)) desvios.push({ t: 'saiu', x, dS: -efeito(x.tipo, x.valor), dV: -x.valor }); });
+  Object.keys(verba).forEach(c => { const u = consumo[c] || 0; if (u > verba[c]) desvios.push({ t: 'verba', cat: c, u, v: verba[c], dS: -(u - verba[c]), dV: u - verba[c] }); });
+  // totais de quem está visível: planejado × previsto agora (lançamentos de hoje + o que ainda resta das verbas)
+  const k3 = t => t === 'entrada' ? 'e' : t === 'investimento' ? 'i' : 'g';
+  const T = { p: { e: 0, g: 0, i: 0 }, a: { e: 0, g: 0, i: 0 } };
+  plano.forEach(x => { if (vis(x.pessoa)) T.p[k3(x.tipo)] += +x.valor || 0; });
+  atuais.forEach(i => { if (vis(i.pessoa)) T.a[k3(i.tipo)] += +i.valor || 0; });
+  Object.keys(verba).forEach(c => { T.p.g += verba[c]; T.a.g += Math.max(0, verba[c] - (consumo[c] || 0)); });
+  T.p.s = T.p.e - T.p.g - T.p.i; T.a.s = T.a.e - T.a.g - T.a.i;
+  const ordemT = { verba: 0, fora: 1, alt: 2, saiu: 3 };
+  desvios.sort((a, b) => Math.abs(b.dS) - Math.abs(a.dS) || ordemT[a.t] - ordemT[b.t]);
+  return { docs, desvios, tags, noPlano, verba, consumo, T, semPlano: visiveis().filter(p => !comPlano.has(p.id)), docsVis: docs.filter(d => vis(d.pessoa)) };
+}
+function renderPlano() {
+  const el = $('#plano'), mes = S.mes, mn = nomeMes(mes), cmp = S.planoCmp;
+  const cab = sub => `<div class="plano-h"><h2 id="planoTit">${cmp ? 'Plano × real' : 'Plano de ' + mn}</h2>${sub || ''}`;
+  if (!cmp) {
+    if (S.planosErro) {
+      el.innerHTML = cab() + `</div><p class="plano-vazio">${RESTRITO ? 'O plano do mês não está disponível agora.' : 'Os planos ainda não estão liberados no Firebase. Confira as regras do Firestore no LEIA-ME.'}</p>`;
+      return;
+    }
+    const pode = podeSalvarPlano(mes);
+    const txt = RESTRITO ? `O plano de ${mn} ainda não foi salvo.`
+      : pode ? `Salve o plano de ${mn} para acompanhar os desvios ao longo do mês: o que mudou de valor, o que entrou fora do plano e quanto já foi das verbas do dia a dia. Depois de salvo, só o administrador altera ou apaga.`
+      : `Nenhum plano foi salvo para ${mn}.`;
+    el.innerHTML = cab() + `</div><div class="plano-vazio"><p>${txt}</p>${pode ? `<button type="button" class="btn primary" data-plano="salvar">Salvar plano de ${mn}</button>` : ''}</div>`;
+    return;
+  }
+  const salvo = Math.min(...cmp.docs.map(d => +d.salvoEm || Infinity)), rev = Math.max(0, ...cmp.docs.map(d => +d.revisadoEm || 0));
+  const sub = `<p class="box-sub">Plano de ${mn} salvo em ${fmtDataHora(salvo)}${rev ? `, revisado em ${fmtDataHora(rev)}` : ''}</p>`;
+  const acts = ADMIN ? `<div class="plano-acts"><button type="button" class="btn" data-plano="revisar">Revisar plano</button><button type="button" class="btn danger" data-plano="apagar">Apagar plano</button></div>` : '';
+  const falta = cmp.semPlano.length ? `<p class="plano-falta">${esc(juntaPt(cmp.semPlano.map(p => p.nome)))} ${cmp.semPlano.length > 1 ? 'não têm' : 'não tem'} plano neste mês.${podeSalvarPlano(mes) ? ` <button type="button" class="link" data-plano="salvar">Salvar o plano de ${esc(juntaPt(cmp.semPlano.map(p => p.nome)))}</button>` : ''}</p>` : '';
+  if (!cmp.docsVis.length) { el.innerHTML = cab(sub) + acts + `</div><p class="plano-vazio">Quem tem plano neste mês está oculto no painel. Toque no olho para ver.</p>` + falta; return; }
+  const T = cmp.T;
+  const linhaT = (k, nome, sentido) => {
+    const p = T.p[k], a = T.a[k], d = a - p;
+    const cls = !d ? 'zero' : sentido === 0 ? '' : (d * sentido > 0 ? 'bom' : 'ruim');
+    return `<tr class="${k === 's' ? 'sobra' : ''}"><th scope="row">${nome}</th><td>${fmt(p)}</td><td>${fmt(a)}</td><td class="dv ${cls}">${d ? fmtSinal(d) : '—'}</td></tr>`;
+  };
+  const cats = Object.keys(cmp.verba).sort((a, b) => cmp.verba[b] - cmp.verba[a]);
+  const verbas = cats.length ? `<ul class="vb">${cats.map(c => {
+    const v = cmp.verba[c], u = cmp.consumo[c] || 0, cc = achaCat('gasto', c), est = u > v;
+    return `<li class="${est ? 'estouro' : ''}"><div class="vb-l"><span>${esc(cc.emoji)} ${esc(cc.nome)}</span><span><b>${fmt(u)}</b> de ${fmt(v)}${est ? ` · passou ${fmt(u - v)}` : ''}</span></div>
+      <div class="pbar" role="img" aria-label="${esc(cc.nome)}: ${fmt(u)} de ${fmt(v)}"><i style="width:${Math.min(100, v ? u / v * 100 : 100).toFixed(1)}%"></i></div></li>`;
+  }).join('')}</ul>` : '<p class="vb-vazio">Nenhuma verba no plano deste mês.</p>';
+  const BDG = { alt: ['alt', 'Alterado'], fora: ['fora', 'Fora do plano'], saiu: ['', 'Saiu do plano'], verba: ['verba', 'Verba estourada'] };
+  const corDe = (d, tipo) => !d.dS ? 'zero' : tipo === 'investimento' ? '' : d.dS > 0 ? 'bom' : 'ruim';
+  const titulo = o => esc(o.desc || achaCat(o.tipo, o.cat).nome);
+  const linhaD = d => {
+    let tit, det, val, tipo;
+    if (d.t === 'verba') { const cc = achaCat('gasto', d.cat); tit = 'Verba de ' + esc(cc.nome); det = `${fmt(d.u)} lançados de ${fmt(d.v)} planejados`; val = fmtSinal(d.dV); tipo = 'gasto'; }
+    else if (d.t === 'saiu') { tit = titulo(d.x); det = esc(nomeDe(d.x.pessoa)) + ' · estava no plano'; val = fmtSinal(d.dV); tipo = d.x.tipo; }
+    else if (d.t === 'fora') { tit = `<button type="button" class="row-btn" data-item="${esc(d.i.id)}">${titulo(d.i)}</button>`; det = `${esc(nomeDe(d.i.pessoa))} · ${esc(achaCat(d.i.tipo, d.i.cat).nome)} · ${TIPO_NOME[d.i.tipo]} novo`; val = fmtSinal(d.dV); tipo = d.i.tipo; }
+    else { tit = `<button type="button" class="row-btn" data-item="${esc(d.i.id)}">${titulo(d.i)}</button>`; det = esc(nomeDe(d.i.pessoa)) + ' · ' + d.mud.map(esc).join(' · '); val = d.dV ? fmtSinal(d.dV) : '—'; tipo = d.i.tipo; }
+    const [bc, bl] = BDG[d.t];
+    return `<li><span class="bdg ${bc}">${bl}</span><span class="dt"><b>${tit}</b><small>${det}</small></span><span class="dv ${corDe(d, tipo)}">${val}</span></li>`;
+  };
+  const N = cmp.desvios.length, lim = S.planoTodos ? N : 6;
+  const lista = N ? `<ul class="dsv">${cmp.desvios.slice(0, lim).map(linhaD).join('')}</ul>${N > 6 ? `<p class="dsv-mais"><button type="button" class="link" data-plano="todos">${S.planoTodos ? 'Mostrar só os maiores' : `Ver todos os ${N} desvios`}</button></p>` : ''}`
+    : '<p class="dsv-ok">Nenhum desvio até agora: tudo dentro do plano.</p>';
+  el.innerHTML = cab(sub) + acts + `</div>
+    <div class="plano-grid">
+      <div><table class="pr"><thead><tr><th scope="col">No mês</th><th scope="col">Planejado</th><th scope="col">Previsto agora</th><th scope="col">Desvio</th></tr></thead>
+        <tbody>${linhaT('e', 'Entradas', 1)}${linhaT('g', 'Gastos', -1)}${linhaT('i', 'Investimentos', 0)}${linhaT('s', 'Sobra', 1)}</tbody></table>
+        <p class="pr-nota">“Previsto agora” são os lançamentos de hoje mais o que ainda resta das verbas.</p></div>
+      <div><p class="vb-tit">Verbas do dia a dia</p>${verbas}</div>
+    </div>
+    <div class="dsv-h"><h3>Desvios</h3><small>${N ? (N === 1 ? '1 desvio' : N + ' desvios') : ''}</small></div>${lista}${falta}`;
+}
+// ---- formulário de salvar / revisar o plano
+function sugestaoVerbas(mes) {
+  // média do que cada um lançou avulso em gastos variáveis nos 3 meses fechados, e o que já foi lançado no mês
+  const ref = mes < S.hoje ? mes : S.hoje;
+  const temLanc = m => itensDoMes(m).some(i => i.origem !== 'fixo');
+  const base = [-3, -2, -1].map(k => addM(ref, k)).filter(temLanc);
+  const est = {}, ja = {};
+  PESSOAS.forEach(p => { est[p.id] = {}; ja[p.id] = {}; });
+  const varAvulso = i => i.tipo === 'gasto' && i.origem === 'avulso' && natDe(i) === 'variavel';
+  base.forEach(m => itensDoMes(m).forEach(i => { if (est[i.pessoa] && varAvulso(i)) est[i.pessoa][i.cat] = (est[i.pessoa][i.cat] || 0) + i.valor; }));
+  PESSOAS.forEach(p => Object.keys(est[p.id]).forEach(c => { est[p.id][c] = Math.round(est[p.id][c] / base.length); }));
+  itensDoMes(mes).forEach(i => { if (ja[i.pessoa] && varAvulso(i)) ja[i.pessoa][i.cat] = (ja[i.pessoa][i.cat] || 0) + i.valor; });
+  return { base, est, ja };
+}
+function abrirPlano(revisar) {
+  const mes = S.mes, mn = nomeMes(mes);
+  if (revisar ? !ADMIN : !podeSalvarPlano(mes)) return;
+  CT = null;
+  const existentes = new Map(planosDoMes(mes).map(d => [d.pessoa, d]));
+  const alvo = revisar ? PESSOAS : PESSOAS.filter(p => !existentes.has(p.id));   // quem entra neste salvamento
+  if (!alvo.length) return;
+  const sug = sugestaoVerbas(mes), verbas = {};
+  alvo.forEach(p => {
+    const ex = existentes.get(p.id); verbas[p.id] = {};
+    if (revisar && ex) Object.entries(ex.verbas || {}).forEach(([c, v]) => { verbas[p.id][c] = +v || 0; });
+    else new Set([...Object.keys(sug.est[p.id]), ...Object.keys(sug.ja[p.id])]).forEach(c => {
+      const v = Math.max(0, (sug.est[p.id][c] || 0) - (sug.ja[p.id][c] || 0));
+      verbas[p.id][c] = v ? Math.ceil(v / 1000) * 1000 : 0;   // arredonda para cima, de R$ 10 em R$ 10
+    });
+  });
+  F = { modo: 'plano', mes, revisar, alvo: alvo.map(p => p.id), verbas, refazer: false, sug, existentes, confirmar: false };
+  const baseTxt = sug.base.length ? juntaPt(sug.base.map(m => nomeMes(m))) : '';
+  $('#sheetTitle').textContent = (revisar ? 'Revisar o plano de ' : 'Plano de ') + mn + ' de ' + mes.slice(0, 4);
+  $('#sheetBody').innerHTML = `
+  <div class="form" id="form" data-modo="plano">
+    <p class="note">${revisar ? 'Você está revisando o plano como administrador. O plano revisado substitui o anterior.'
+      : `O plano guarda o que está previsto para ${mn} e uma verba para os gastos do dia a dia. Ao longo do mês, o app mostra o que mudou, o que entrou fora do plano e quanto já foi de cada verba. <b>Depois de salvo, só o administrador pode alterar ou apagar.</b>`}</p>
+    ${revisar ? `<div><label class="chk"><input type="checkbox" id="pRefazer"> Refazer a foto dos lançamentos com o previsto de hoje</label>
+      <p class="hint">Desmarcado, os lançamentos do plano continuam os mesmos e só as verbas mudam.</p></div>` : ''}
+    <div><span class="flabel">Lançamentos que entram no plano</span><ul class="pf-res" id="pfRes"></ul></div>
+    <div><span class="flabel">Verbas para os gastos do dia a dia</span>
+      <p class="hint">Quanto ainda deve ser gasto no mês em cada categoria, além do que já está lançado. ${baseTxt ? `A sugestão é a média de ${esc(baseTxt)} menos o que já foi lançado.` : 'Ainda não há meses anteriores para sugerir valores.'} Deixe em branco para não ter verba.</p>
+      ${alvo.map(p => `<div class="pf-pes"><h4><i class="dot" style="--c:${p.cor}"></i>${esc(p.nome)}</h4><div id="pfRows_${esc(p.id)}"></div>
+        <select class="txt pf-add" data-add-verba="${esc(p.id)}" aria-label="Adicionar verba para ${esc(p.nome)}"></select></div>`).join('')}
+    </div>
+    <div><span class="flabel">Total planejado${alvo.length < PESSOAS.length ? ' (' + esc(juntaPt(alvo.map(p => p.nome))) + ')' : ''}</span><div class="pf-tot" id="pfTot"></div></div>
+    <p class="err" id="fErr" role="alert"></p>
+    <div class="delbox" id="delBox" hidden></div>
+    <div class="actions" id="fActs"><button type="button" class="btn" data-close>Cancelar</button><button type="button" class="btn primary" id="fSave">${revisar ? 'Salvar revisão' : 'Salvar plano'}</button></div>
+  </div>`;
+  F.alvo.forEach(renderPfRows);
+  renderPfRes();
+  abrirSheet();
+}
+function itensParaPlano(pid) {
+  const ex = F.existentes.get(pid);
+  if (F.revisar && !F.refazer && ex) return (ex.itens || []).map(x => ({ ...x, pessoa: x.pessoa || pid }));
+  return itensDoMes(F.mes).filter(i => i.pessoa === pid).map(fotoItem);
+}
+function renderPfRows(pid) {
+  const box = $('#pfRows_' + pid); if (!box) return;
+  const ordem = catsGasto().map(c => c.id), pos = c => { const i = ordem.indexOf(c); return i < 0 ? 999 : i; };
+  const cats = Object.keys(F.verbas[pid]).sort((a, b) => pos(a) - pos(b));
+  box.innerHTML = cats.map(c => {
+    const cc = achaCat('gasto', c), e = F.sug.est[pid][c] || 0, j = F.sug.ja[pid][c] || 0, v = F.verbas[pid][c];
+    const dica = [e ? 'média ' + fmt(e) : '', j ? 'já lançado ' + fmt(j) : ''].filter(Boolean).join(' · ');
+    return `<div class="pf-vb"><label for="vb_${esc(pid)}_${esc(c)}">${esc(cc.emoji)} ${esc(cc.nome)}${dica ? `<small>${dica}</small>` : ''}</label>
+      <input class="txt" id="vb_${esc(pid)}_${esc(c)}" inputmode="decimal" autocomplete="off" placeholder="0,00" data-verba="${esc(pid)}|${esc(c)}" value="${v ? fmtNum(v) : ''}"></div>`;
+  }).join('') || '<p class="hint">Nenhuma verba. Escolha uma categoria abaixo para adicionar.</p>';
+  const sel = $(`[data-add-verba="${CSS.escape(pid)}"]`);
+  const livres = catsGasto().filter(c => !(c.id in F.verbas[pid]));
+  sel.innerHTML = '<option value="">+ Adicionar categoria</option>' + livres.map(c => `<option value="${esc(c.id)}">${esc(c.emoji)} ${esc(c.nome)}</option>`).join('');
+  sel.hidden = !livres.length;
+}
+function renderPfRes() {
+  const k3 = t => t === 'entrada' ? 'e' : t === 'investimento' ? 'i' : 'g';
+  const tot = { e: 0, g: 0, i: 0 };
+  $('#pfRes').innerHTML = F.alvo.map(pid => {
+    const its = itensParaPlano(pid), t = { e: 0, g: 0, i: 0 }, n = { e: 0, g: 0, i: 0 };
+    its.forEach(x => { t[k3(x.tipo)] += +x.valor || 0; n[k3(x.tipo)]++; });
+    const vb = soma(Object.values(F.verbas[pid]), v => v > 0 ? v : 0);
+    tot.e += t.e; tot.g += t.g + vb; tot.i += t.i;
+    return `<li><b>${esc(nomeDe(pid))}</b><span>entradas ${fmt(t.e)} · gastos ${fmt(t.g)} (${qtd(n.g)}) · investimentos ${fmt(t.i)}${vb ? ` · verbas ${fmt(vb)}` : ''}</span></li>`;
+  }).join('');
+  const s = tot.e - tot.g - tot.i;
+  $('#pfTot').innerHTML = `<div><span>Entradas</span><b>${fmt(tot.e)}</b></div><div><span>Gastos com verbas</span><b>${fmt(tot.g)}</b></div><div><span>Investimentos</span><b>${fmt(tot.i)}</b></div><div><span>Sobra planejada</span><b class="${s < 0 ? 'neg' : ''}">${fmt(s)}</b></div>`;
+}
+function salvarPlano() {
+  const err = $('#fErr'); err.textContent = '';
+  for (const pid of F.alvo) for (const [c, v] of Object.entries(F.verbas[pid])) {
+    if (!(v >= 0)) { err.textContent = `Confira a verba de ${achaCat('gasto', c).nome} (${nomeDe(pid)}).`; const i = $(`[data-verba="${CSS.escape(pid + '|' + c)}"]`); if (i) i.focus(); return; }
+  }
+  if (!F.confirmar) {
+    F.confirmar = true;
+    $('#delBox').innerHTML = F.revisar
+      ? `<p>O plano revisado substitui o anterior de ${nomeMes(F.mes)}. Salvar a revisão?</p><div class="set-row"><button type="button" class="btn primary" data-pconf="sim">Salvar revisão</button><button type="button" class="btn" data-pconf="nao">Voltar</button></div>`
+      : `<p>Depois de salvo, o plano de ${nomeMes(F.mes)} só pode ser alterado ou apagado pelo administrador. Salvar agora?</p><div class="set-row"><button type="button" class="btn primary" data-pconf="sim">Salvar plano</button><button type="button" class="btn" data-pconf="nao">Voltar</button></div>`;
+    $('#delBox').hidden = false; $('#fActs').hidden = true;
+    const b = $('#delBox [data-pconf="sim"]'); if (b) b.focus();
+    return;
+  }
+  const agora = Date.now();
+  const docs = F.alvo.map(pid => {
+    const ex = F.existentes.get(pid), vb = {};
+    Object.entries(F.verbas[pid]).forEach(([c, v]) => { if (v > 0) vb[c] = v; });
+    return { mes: F.mes, pessoa: pid, itens: itensParaPlano(pid), verbas: vb,
+      salvoEm: ex ? (+ex.salvoEm || agora) : agora, revisadoEm: ex && F.revisar ? agora : null, versao: ex ? (+ex.versao || 1) + 1 : 1 };
+  });
+  const p = store.salvarPlano(docs).catch(e => {
+    if (e && e.code === 'permission-denied') throw new Error(ADMIN ? 'o Firebase recusou. Confira se o login de administrador está nas regras.' : 'já existe um plano salvo para este mês e só o administrador pode alterá-lo.');
+    throw e;
+  });
+  vigiar(p, F.revisar ? 'Plano revisado' : `Plano de ${nomeMes(F.mes)} salvo`);
+  fechar();
+}
+function abrirApagarPlano() {
+  if (!ADMIN) return;
+  const docs = planosDoMes(S.mes); if (!docs.length) return;
+  CT = null;
+  F = { modo: 'planoDel', mes: S.mes, ids: docs.map(d => idPlano(d.mes, d.pessoa)) };
+  $('#sheetTitle').textContent = 'Apagar o plano de ' + nomeMes(S.mes);
+  $('#sheetBody').innerHTML = `<div class="form" id="form" data-modo="planoDel">
+    <p class="note">O plano de ${nomeMes(S.mes)} de ${S.mes.slice(0, 4)} (${esc(juntaPt(docs.map(d => nomeDe(d.pessoa))))}) será apagado. Os lançamentos do mês não mudam. Depois, dá para salvar um plano novo.</p>
+    <div class="actions"><button type="button" class="btn" data-close>Cancelar</button><button type="button" class="btn danger solid" id="fSave">Apagar plano</button></div></div>`;
+  abrirSheet();
+}
+function apagarPlano() {
+  vigiar(store.apagarPlano(F.ids).catch(e => { if (e && e.code === 'permission-denied') throw new Error('só o administrador pode apagar o plano.'); throw e; }), 'Plano apagado');
+  fechar();
+}
+function metaCad(it) {
+  const partes = [];
+  const rec = it.origemRec ? S.recs.find(x => x.id === it.origemRec) : null;
+  if (rec && fmtDataHora(rec.ts)) {
+    partes.push(`Cadastrado em <b>${fmtDataHora(rec.ts)}</b>`);
+    const alt = Math.max(+it.ts || 0, +it.editadoEm || 0);
+    if (fmtDataHora(alt)) partes.push(`alterado neste mês em ${fmtDataHora(alt)}`);
+  } else {
+    if (fmtDataHora(it.ts)) partes.push(`Cadastrado em <b>${fmtDataHora(it.ts)}</b>`);
+    if (fmtDataHora(it.editadoEm)) partes.push(`alterado em ${fmtDataHora(it.editadoEm)}`);
+  }
+  const cmp = S.planoCmp;
+  if (cmp && it.mes === S.mes) {
+    const t = cmp.tags.get(it.id), x = cmp.noPlano.get(it.id);
+    if (t === 'fora') partes.push('fora do plano do mês');
+    else if (t === 'verba') partes.push('dentro da verba de ' + esc(achaCat('gasto', it.cat).nome));
+    else if (t === 'alt' && x) partes.push(x.valor !== it.valor ? 'no plano: ' + fmt(x.valor) : 'alterado após o plano');
+  }
+  return partes.length ? `<p class="meta-cad" id="fMeta">${partes.map(p => `<span>${p}</span>`).join('')}</p>` : '';
 }
 
 /* ================= Saldo inicial dos investimentos ================= */
@@ -2136,10 +2567,11 @@ function abrirConfig() {
   CT = catsGasto().map(c => ({ ...c }));
   $('#sheetTitle').textContent = 'Configurações';
   const nomeR = RESTRITO ? PESSOAS[0].nome : '';
-  const perfilTxt = RESTRITO ? `Perfil: vê e lança só os lançamentos de ${esc(nomeR)}.` : 'Perfil: família, vê e lança para todos.';
+  const perfilTxt = RESTRITO ? `Perfil: vê e lança só os lançamentos de ${esc(nomeR)}.`
+    : ADMIN ? 'Perfil: administrador, vê e lança para todos e é o único que altera ou apaga o plano do mês.' : 'Perfil: família, vê e lança para todos.';
   const restritosCfg = [...new Set(Object.values(SOMENTE_PROPRIO))].map(id => (CFG.pessoas || []).find(p => p.id === id)).filter(Boolean);
   const testePerfis = restritosCfg.length ? `<p>Veja o app como cada perfil vai ver depois de publicado.</p>
-       <div class="set-row"><button type="button" class="btn ${RESTRITO ? '' : 'primary'}" data-perfil-teste="">Família</button>${restritosCfg.map(p => `<button type="button" class="btn ${RESTRITO === p.id ? 'primary' : ''}" data-perfil-teste="${esc(p.id)}">Só ${esc(p.nome)}</button>`).join('')}</div>` : '';
+       <div class="set-row"><button type="button" class="btn ${RESTRITO || ADMIN ? '' : 'primary'}" data-perfil-teste="">Família</button><button type="button" class="btn ${ADMIN ? 'primary' : ''}" data-perfil-teste="${PERFIL_ADMIN_TESTE}">Administrador</button>${restritosCfg.map(p => `<button type="button" class="btn ${RESTRITO === p.id ? 'primary' : ''}" data-perfil-teste="${esc(p.id)}">Só ${esc(p.nome)}</button>`).join('')}</div>` : '';
   const conta = store.local
     ? `<p>Modo teste: os lançamentos ficam só neste navegador. Para sincronizar computador e celular, siga o LEIA-ME.</p>
        <div class="set-row"><button type="button" class="btn" id="sDemo">Preencher com exemplo</button><button type="button" class="btn danger" id="sLimpar">Apagar dados de teste</button></div>`
@@ -2208,7 +2640,7 @@ async function baixarBackup() {
   let dados;
   try { dados = await store.exportAll(); } catch (e) { toast('Não foi possível gerar a cópia agora. Tente de novo com internet.'); return; }
   const obj = { app: 'financas-familia', geradoEm: new Date().toISOString(), perfil: RESTRITO || 'familia',
-    lancamentos: dados.lanc, recorrentes: dados.recs, categorias: S.cats || null };
+    lancamentos: dados.lanc, recorrentes: dados.recs, planos: dados.planos || [], categorias: S.cats || null };
   const a = document.createElement('a');
   a.href = URL.createObjectURL(new Blob([JSON.stringify(obj, null, 1)], { type: 'application/json' }));
   a.download = `financas-copia-${hojeISO()}.json`;
@@ -2317,6 +2749,12 @@ async function iniciarDados() {
     recs(a) { S.recs = a; agenda(); },
     cats(l) { S.cats = l && l.length ? l : null; agenda(); },
     invest(a) { S.invest = a || []; agenda(); },
+    planosYear(y, docs) {
+      if (docs === null) S.planosPorAno.delete(y); else S.planosPorAno.set(y, docs);
+      S.planos = new Map(); S.planosPorAno.forEach(l => l.forEach(d => S.planos.set(idPlano(d.mes, d.pessoa), d)));
+      S.planosErro = null; agenda();
+    },
+    planosErro(e) { console.error(e); S.planosErro = (e && e.code) || 'erro'; agenda(); },
     meta(m) { S.pend = !!m.hasPendingWrites; atualizaSync(); },
     error: erroDados
   });
@@ -2395,6 +2833,15 @@ function ligarEventos() {
       const bt = $('#stSeg [data-st="aberto"]'); if (bt) bt.focus({ preventScroll: true });
     }
   });
+  $('#plano').addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return;
+    if (b.dataset.item) return abrirEdicao(b.dataset.item);
+    const a = b.dataset.plano;
+    if (a === 'salvar') abrirPlano(false);
+    else if (a === 'revisar') abrirPlano(true);
+    else if (a === 'apagar') abrirApagarPlano();
+    else if (a === 'todos') { S.planoTodos = !S.planoTodos; S.foco = '#plano [data-plano="todos"]'; render(); }
+  });
   $('#stSeg').addEventListener('click', e => {
     const b = e.target.closest('[data-st]'); if (!b) return;
     S.st = b.dataset.st; S.foco = `#stSeg [data-st="${S.st}"]`; render();
@@ -2424,6 +2871,13 @@ function ligarEventos() {
     if (F) {
       if (b.id === 'fCalcBtn') return alternarCalc();
       if (b.dataset.k && b.closest('#fCalc')) return teclaCalc(b.dataset.k);
+      if (F.modo === 'plano') {
+        if (b.id === 'fSave') return salvarPlano();
+        if (b.dataset.pconf === 'sim') return salvarPlano();
+        if (b.dataset.pconf === 'nao') { F.confirmar = false; $('#delBox').hidden = true; $('#fActs').hidden = false; return; }
+        return;
+      }
+      if (F.modo === 'planoDel') { if (b.id === 'fSave') return apagarPlano(); return; }
       if (F.modo === 'inicial') {
         if (b.id === 'fSave') return salvarInicial();
         if (b.id === 'fDel') return pedirExclusaoInicial();
@@ -2469,12 +2923,22 @@ function ligarEventos() {
   });
   body.addEventListener('input', e => {
     if (CT) { const row = e.target.closest('.ce'); if (row) { const c = CT[+row.dataset.i]; if (e.target.classList.contains('em')) c.emoji = e.target.value; else c.nome = e.target.value; } return; }
+    if (F && F.modo === 'plano' && e.target.dataset.verba) {
+      const [pid, c] = e.target.dataset.verba.split('|'), t = e.target.value.trim();
+      F.verbas[pid][c] = t ? valorDoCampo(t) : 0; renderPfRes(); return;
+    }
     if (F && e.target.id === 'fValor') { atualizaCalc(); if (F.modo === 'inicial') dicaInicial(); else { dicaParcela(); dicaFixa(); } }
     if (F && e.target.id === 'fVenc') { F.vencMudou = true; dicaVenc(); }
   });
   body.addEventListener('change', e => {
     if (!F) return;
     if (/^fRef[MA]$/.test(e.target.id)) { dicaInicial(); return; }
+    if (F.modo === 'plano') {
+      if (e.target.id === 'pRefazer') { F.refazer = e.target.checked; renderPfRes(); return; }
+      const pid = e.target.dataset.addVerba;
+      if (pid && e.target.value) { const c = e.target.value; F.verbas[pid][c] = 0; renderPfRows(pid); renderPfRes(); const i = $(`[data-verba="${CSS.escape(pid + '|' + c)}"]`); if (i) i.focus(); }
+      return;
+    }
     if (e.target.id === 'fVenc') { F.vencMudou = true; dicaVenc(); return; }
     if (e.target.id === 'fPago') { F.pago = e.target.checked; return; }
     if (e.target.id === 'fN' || e.target.id === 'fIni') dicaParcela();
@@ -2490,6 +2954,7 @@ function ligarEventos() {
     }
   });
   body.addEventListener('focusout', e => {
+    if (F && F.modo === 'plano' && e.target.dataset.verba) { const v = valorDoCampo(e.target.value); if (v > 0) e.target.value = fmtNum(v); return; }
     // com a calculadora aberta a conta fica como está até tocar em "=" ou "Usar"
     if (F && e.target.id === 'fValor' && !F.calc) {
       const v = valorDoCampo(e.target.value);
@@ -2542,9 +3007,10 @@ async function boot() {
   }
   if (!USA_FIREBASE) {
     const pt = LS.get(LS_PERFIL_TESTE);
-    if (pt) aplicarPerfil(pt);
+    if (pt === PERFIL_ADMIN_TESTE) ADMIN = true; else if (pt) aplicarPerfil(pt);
     store = LocalStore(RESTRITO);
     $('#banner').hidden = false;
+    if (ADMIN) $('#banner p').innerHTML = '<b>Modo teste, vendo como administrador.</b> Só este perfil altera ou apaga o plano do mês. Para voltar ao perfil da família, use Configurações.';
     if (RESTRITO) $('#banner p').innerHTML = `<b>Modo teste, vendo como ${esc(PESSOAS[0].nome)}.</b> É assim que esse perfil vai ver o app depois de publicado. Para voltar ao perfil da família, use Configurações.`;
     await iniciarDados();
     return;
@@ -2560,6 +3026,7 @@ async function boot() {
       if (!store) {
         carregando('Abrindo os lançamentos…');
         aplicarPerfil(SOMENTE_PROPRIO[u.uid]);
+        ADMIN = !RESTRITO && ADMINS.includes(u.uid);
         store = FirebaseStore(RESTRITO);
         await iniciarDados();
       }

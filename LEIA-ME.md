@@ -124,6 +124,25 @@ cada nome informa o saldo inicial (quanto já estava investido antes de um mês)
 cada investimento lançado vai somando. Para atualizar o saldo com rendimentos, edite o saldo
 inicial e escolha um mês mais recente.
 
+## Plano do mês
+No quadro "Plano de <mês>", o botão "Salvar plano" tira uma foto do mês: os lançamentos previstos
+(entradas, gastos fixos, parcelas, investimentos) e uma verba por categoria para os gastos do dia a
+dia, como mercado e restaurante. A verba sugerida é a média dos últimos 3 meses menos o que já foi
+lançado. Ao longo do mês, o quadro "Plano × real" mostra:
+- planejado × previsto agora (lançamentos de hoje mais o que ainda resta das verbas);
+- quanto já foi de cada verba;
+- os desvios: lançamento alterado, fora do plano, que saiu do plano ou verba estourada.
+
+Na tabela, os lançamentos ganham a etiqueta "Fora do plano" ou "Alterado após o plano". O plano é
+salvo por pessoa: o Rhuan vê só o dele.
+
+Depois de salvo, o plano só pode ser revisado ou apagado pelo **administrador** (login próprio). Isso
+é garantido pelas regras do Firestore. O UID dessa conta fica em dois lugares: na função `admin()`
+do `firestore.rules` e em `admins` no `config.js`.
+
+## Data de cadastro
+Ao abrir um lançamento aparece quando ele foi cadastrado e, se foi editado depois, quando.
+
 ## Cópia de segurança
 Em Configurações, "Baixar cópia de segurança" gera um arquivo com todos os lançamentos do jeito
 que estão salvos. Vale guardar uma cópia de tempos em tempos.
@@ -139,7 +158,7 @@ já tem lançamentos.
 
 ## Atualizar o app depois
 Substitua os arquivos no GitHub. Se mudar o `index.html`, aumente o número em `sw.js`
-(`financas-v9` → `financas-v10`) para os aparelhos pegarem a versão nova.
+(`financas-v10` → `financas-v11`) para os aparelhos pegarem a versão nova.
 
 ## Arquivos
 - `index.html`: o app.

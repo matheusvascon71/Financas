@@ -13,7 +13,13 @@ service cloud.firestore {
     // acrescente o UID da nova conta nesta lista, separado por vírgula.
     function familia() {
       return request.auth != null
-        && request.auth.uid in ['noGjYEMytLdkMJ4xNzwjCBsASRf2'];
+        && (request.auth.uid in ['noGjYEMytLdkMJ4xNzwjCBsASRf2'] || admin());
+    }
+
+    // Administrador: vê e lança como a família e é o ÚNICO que altera ou apaga um plano salvo.
+    function admin() {
+      return request.auth != null
+        && request.auth.uid in ['MYCyVBqmJtXuTxhFEwHo1c2JC723'];
     }
 
     // Perfil do Rhuan: vê e lança só os lançamentos dele (pessoa "rhuan").
@@ -37,6 +43,15 @@ service cloud.firestore {
       allow read, delete: if familia() || (rhuan() && doRhuan(resource.data));
       allow create:       if familia() || (rhuan() && doRhuan(request.resource.data));
       allow update:       if familia() || (rhuan() && doRhuan(resource.data) && doRhuan(request.resource.data));
+    }
+
+    // Plano do mês: um documento por pessoa e mês (ex.: "2026-12_matheus").
+    // A família cria o plano; depois de salvo, só o administrador altera ou apaga.
+    // O Rhuan vê só o plano dele.
+    match /planos/{id} {
+      allow read:           if familia() || (rhuan() && doRhuan(resource.data));
+      allow create:         if familia() && id == request.resource.data.mes + '_' + request.resource.data.pessoa;
+      allow update, delete: if admin();
     }
 
     // Categorias: todos leem, só a família altera

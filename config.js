@@ -21,6 +21,10 @@ window.APP_CONFIG = {
     "IzEDOP7KELPoikPGZLqCU1mikr82": "rhuan"
   },
 
+  // Administrador: vê tudo como a família e é o ÚNICO que altera ou apaga um plano do mês já salvo.
+  // Coloque o UID da conta de administrador (o mesmo da função admin() no firestore.rules).
+  admins: ["MYCyVBqmJtXuTxhFEwHo1c2JC723"],
+
   // Cole aqui os valores do "firebaseConfig" (passo 4 do LEIA-ME).
   // Enquanto apiKey estiver vazio, o app roda em MODO TESTE:
   // os dados ficam só no navegador onde você abriu o arquivo.
